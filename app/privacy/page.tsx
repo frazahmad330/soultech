@@ -136,7 +136,7 @@ export default function Privacy() {
 
         {/* Children's Privacy */}
         <section className="mb-12">
-          <h2 className="text-3xl font-bold mb-6 text-neon-blue">Children's Privacy</h2>
+          <h2 className="text-3xl font-bold mb-6 text-neon-blue">Children&apos;s Privacy</h2>
           <p className="text-gray-300 leading-relaxed">
             Our services are not intended for children under the age of 13. We do not knowingly collect 
             personal information from children under 13. If we become aware that we have collected 
@@ -170,7 +170,7 @@ export default function Privacy() {
           <h2 className="text-3xl font-bold mb-6 text-neon-blue">Changes to This Privacy Policy</h2>
           <p className="text-gray-300 leading-relaxed">
             We may update this Privacy Policy from time to time. We will notify you of any material changes 
-            by posting the new Privacy Policy on this page and updating the "Last Updated" date. We encourage 
+            by posting the new Privacy Policy on this page and updating the &quot;Last Updated&quot; date. We encourage 
             you to review this Privacy Policy periodically.
           </p>
         </section>

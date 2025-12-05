@@ -33,8 +33,8 @@ export default function Contact() {
             Contact Us
           </h1>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Have a question or want to work with us? We'd love to hear from you. 
-            Send us a message and we'll respond as soon as possible.
+            Have a question or want to work with us? We&apos;d love to hear from you. 
+            Send us a message and we&apos;ll respond as soon as possible.
           </p>
           <div className="w-24 h-1 bg-neon-blue mx-auto mt-6"></div>
         </div>

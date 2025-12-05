@@ -85,7 +85,7 @@ export default function Home() {
               Our Gaming Projects
             </h2>
             <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-              Explore our portfolio of innovative gaming experiences that push the boundaries of what's possible
+              Explore our portfolio of innovative gaming experiences that push the boundaries of what&apos;s possible
             </p>
           </div>
 

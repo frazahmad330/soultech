@@ -19,7 +19,7 @@ export default function About() {
             the gaming industry through innovation, creativity, and cutting-edge technology.
           </p>
           <p className="text-gray-300 text-lg leading-relaxed">
-            We believe that gaming is not just entertainment—it's an art form that brings people together, 
+            We believe that gaming is not just entertainment—it&apos;s an art form that brings people together, 
             tells compelling stories, and creates unforgettable memories. Every project we undertake is 
             crafted with passion, precision, and a vision for the future.
           </p>
@@ -80,7 +80,7 @@ export default function About() {
           </p>
           <p className="text-gray-300 text-lg leading-relaxed">
             We foster a collaborative environment where creativity flourishes, ideas are valued, and innovation 
-            is encouraged. Together, we're building the future of gaming, one project at a time.
+            is encouraged. Together, we&apos;re building the future of gaming, one project at a time.
           </p>
         </section>
 
